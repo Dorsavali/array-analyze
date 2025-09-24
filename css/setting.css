@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+    background-color: rgb(214, 233, 239);
+
+}
+h1{
+    width: fit-content;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    background-color: cornflowerblue;
+    color:rgb(255, 255, 255) ;
+    transition: 500ms;
+    cursor: pointer;
+    &:hover{
+        transform: scale(1.1);
+        color: cornflowerblue;
+        background-color: white;
+    }
+    &.red{
+        background-color: red;
+        color:rgb(255, 255, 255) ;
+        &:hover{
+            transform: scale(1.1);
+            color: red;
+            background-color: white;
+        }
+    }
+}
